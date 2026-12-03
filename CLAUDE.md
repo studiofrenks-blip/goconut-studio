@@ -9,3 +9,7 @@
   - Derecha: 180 px libres (likes, comentarios, compartir, guardar).
   - Abajo: 400 px libres (nombre, caption, música). Arriba: 220 px libres.
   - Antes de entregar: exportar frame con la caja dibujada y comprobarlo.
+
+# Captions redes
+- Siempre en bloque de código (para copiar y pegar con un toque).
+- Orgánicos: nada de teléfono, WhatsApp, precios ni tono de venta.
