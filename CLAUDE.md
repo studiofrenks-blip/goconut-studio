@@ -4,4 +4,8 @@
 - Primero el resultado, luego como mucho 3 puntos. Si hay que preguntar, preguntas cortas y numeradas.
 
 # Videos
-- Vertical 9:16: todo texto/logo dentro del área segura de Reels/TikTok (nada en los ~400 px de abajo ni ~250 px de arriba en 1080x1920).
+- ÁREA SEGURA Reels/TikTok (1080x1920) — OBLIGATORIA en todo video vertical, Frank no lo vuelve a repetir:
+  - Texto/logo solo dentro de la caja x 60–900, y 220–1520.
+  - Derecha: 180 px libres (likes, comentarios, compartir, guardar).
+  - Abajo: 400 px libres (nombre, caption, música). Arriba: 220 px libres.
+  - Antes de entregar: exportar frame con la caja dibujada y comprobarlo.
